@@ -4,9 +4,7 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   font-family: 'Poppins', sans-serif;
@@ -47,7 +45,7 @@ body {
 
 .nav {
   display: flex;
-  gap: 30px;
+  gap: 24px;
 }
 
 .nav a {
@@ -57,9 +55,7 @@ body {
   font-size: 15px;
 }
 
-.nav a:hover {
-  color: #d58b98;
-}
+.nav a:hover { color: #d58b98; }
 
 .hero {
   min-height: 100vh;
@@ -73,9 +69,7 @@ body {
   background-position: center;
 }
 
-.hero-content {
-  max-width: 690px;
-}
+.hero-content { max-width: 690px; }
 
 .eyebrow {
   text-transform: uppercase;
@@ -90,6 +84,7 @@ body {
 .frase h2,
 .section-title h2,
 .marta h2,
+.entrega h2,
 .contacto h2 {
   font-family: 'Playfair Display', serif;
   font-size: 72px;
@@ -127,9 +122,7 @@ body {
   text-align: center;
 }
 
-.frase h2 span {
-  color: #d58b98;
-}
+.frase h2 span { color: #d58b98; }
 
 .frase p {
   max-width: 780px;
@@ -150,9 +143,7 @@ body {
 }
 
 .productos .section-title h2,
-.contacto h2 {
-  color: white;
-}
+.contacto h2 { color: white; }
 
 .product-grid {
   display: grid;
@@ -169,9 +160,7 @@ body {
   transition: 0.3s ease;
 }
 
-.product-card:hover {
-  transform: translateY(-10px);
-}
+.product-card:hover { transform: translateY(-10px); }
 
 .product-card h3 {
   font-size: 25px;
@@ -191,9 +180,7 @@ body {
   transition: 0.35s ease;
 }
 
-.product-card:hover .product-img {
-  transform: scale(1.05);
-}
+.product-card:hover .product-img { transform: scale(1.05); }
 
 .img-taza {
   background-image:
@@ -201,20 +188,9 @@ body {
     url("images/taza.jpg");
 }
 
-.img-camiseta {
-  background-image:
-    linear-gradient(135deg, #f6e6e2, #ffffff);
-}
-
-.img-bolsa {
-  background-image:
-    linear-gradient(135deg, #ead5c8, #ffffff);
-}
-
-.img-gorra {
-  background-image:
-    linear-gradient(135deg, #d8b7b2, #ffffff);
-}
+.img-camiseta { background-image: linear-gradient(135deg, #f6e6e2, #ffffff); }
+.img-bolsa { background-image: linear-gradient(135deg, #ead5c8, #ffffff); }
+.img-gorra { background-image: linear-gradient(135deg, #d8b7b2, #ffffff); }
 
 .marta {
   padding: 120px 7%;
@@ -293,13 +269,8 @@ body {
   box-shadow: 0 25px 60px rgba(0,0,0,0.12);
 }
 
-.gallery-item.tall {
-  min-height: 420px;
-}
-
-.gallery-item.wide {
-  min-height: 320px;
-}
+.gallery-item.tall { min-height: 420px; }
+.gallery-item.wide { min-height: 320px; }
 
 .como {
   padding: 110px 7%;
@@ -335,6 +306,40 @@ body {
   line-height: 1.8;
 }
 
+.entrega {
+  padding: 110px 7%;
+  background:
+    radial-gradient(circle at left, rgba(213,139,152,0.18), transparent 34%),
+    #fffaf7;
+}
+
+.entrega-box {
+  max-width: 980px;
+  margin: auto;
+  padding: 58px;
+  border-radius: 38px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 28px 75px rgba(0,0,0,0.08);
+  border: 1px solid rgba(213,139,152,0.18);
+}
+
+.entrega-box h2 {
+  font-size: 58px;
+  color: #241818;
+}
+
+.entrega-box p {
+  font-size: 19px;
+  line-height: 1.85;
+  color: #4b3b3b;
+  margin-bottom: 18px;
+}
+
+.entrega-box strong {
+  color: #241818;
+}
+
 .contacto {
   padding: 130px 7%;
   text-align: center;
@@ -354,7 +359,7 @@ body {
 .contacto p {
   font-size: 21px;
   line-height: 1.8;
-  margin-bottom: 36px;
+  margin-bottom: 28px;
 }
 
 .contact-buttons {
@@ -405,13 +410,8 @@ footer {
 }
 
 @media (max-width: 1050px) {
-  .product-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .marta {
-    grid-template-columns: 1fr;
-  }
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .marta { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 800px) {
@@ -420,13 +420,9 @@ footer {
     padding: 0 6%;
   }
 
-  .nav {
-    display: none;
-  }
+  .nav { display: none; }
 
-  .logo {
-    font-size: 25px;
-  }
+  .logo { font-size: 25px; }
 
   .hero {
     padding: 130px 6% 70px;
@@ -441,19 +437,19 @@ footer {
   .frase h2,
   .section-title h2,
   .marta h2,
+  .entrega h2,
   .contacto h2 {
     font-size: 43px;
   }
 
-  .hero-text {
-    font-size: 17px;
-  }
+  .hero-text { font-size: 17px; }
 
   .frase,
   .productos,
   .marta,
   .galeria,
   .como,
+  .entrega,
   .contacto {
     padding: 80px 6%;
   }
@@ -463,12 +459,14 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  .entrega-box {
+    padding: 36px 24px;
+  }
+
   .contact-buttons {
     flex-direction: column;
     align-items: center;
   }
 
-  .btn {
-    width: fit-content;
-  }
+  .btn { width: fit-content; }
 }
