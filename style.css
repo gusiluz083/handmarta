@@ -1,0 +1,474 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffaf7;
+  color: #1f1717;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 86px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 250, 247, 0.86);
+  backdrop-filter: blur(16px);
+  z-index: 1000;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+}
+
+.logo {
+  text-decoration: none;
+  color: #1f1717;
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #d58b98;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav a {
+  color: #241818;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.nav a:hover {
+  color: #d58b98;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 150px 7% 70px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(255,250,247,0.96) 0%, rgba(255,250,247,0.78) 38%, rgba(255,250,247,0.1) 75%),
+    url("images/hero-handmarta.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 690px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 13px;
+  color: #b7895f;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.hero h1,
+.frase h2,
+.section-title h2,
+.marta h2,
+.contacto h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 72px;
+  line-height: 1.03;
+  color: #241818;
+  margin-bottom: 28px;
+}
+
+.hero-text {
+  max-width: 570px;
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 38px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 17px 36px;
+  border-radius: 999px;
+  background: #d58b98;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  box-shadow: 0 18px 34px rgba(213,139,152,0.34);
+  transition: 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  background: #bd727f;
+}
+
+.frase {
+  padding: 120px 10%;
+  text-align: center;
+}
+
+.frase h2 span {
+  color: #d58b98;
+}
+
+.frase p {
+  max-width: 780px;
+  margin: auto;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.productos {
+  padding: 110px 7%;
+  background: #171111;
+  color: white;
+}
+
+.section-title {
+  max-width: 850px;
+  margin-bottom: 55px;
+}
+
+.productos .section-title h2,
+.contacto h2 {
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+.product-card {
+  background: #fffaf7;
+  color: #1f1717;
+  border-radius: 34px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.22);
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.product-card h3 {
+  font-size: 25px;
+  padding: 24px 24px 8px;
+}
+
+.product-card p {
+  padding: 0 24px 30px;
+  line-height: 1.7;
+  color: #5c4d4d;
+}
+
+.product-img {
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+  transition: 0.35s ease;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+.img-taza {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.05), rgba(255,255,255,0.15)),
+    url("images/taza.jpg");
+}
+
+.img-camiseta {
+  background-image:
+    linear-gradient(135deg, #f6e6e2, #ffffff);
+}
+
+.img-bolsa {
+  background-image:
+    linear-gradient(135deg, #ead5c8, #ffffff);
+}
+
+.img-gorra {
+  background-image:
+    linear-gradient(135deg, #d8b7b2, #ffffff);
+}
+
+.marta {
+  padding: 120px 7%;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+  align-items: center;
+  background:
+    radial-gradient(circle at right, rgba(213,139,152,0.25), transparent 32%),
+    #fffaf7;
+}
+
+.marta-text p {
+  font-size: 18px;
+  line-height: 1.85;
+  margin-bottom: 22px;
+  max-width: 760px;
+}
+
+.marta-card {
+  min-height: 420px;
+  border-radius: 42px;
+  padding: 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  color: white;
+  background:
+    linear-gradient(rgba(20,14,14,0.28), rgba(20,14,14,0.78)),
+    url("images/hero-handmarta.png");
+  background-size: cover;
+  background-position: center right;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.18);
+}
+
+.marta-card p {
+  color: #e7c27a;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.marta-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  line-height: 1.08;
+  margin-top: 14px;
+}
+
+.galeria {
+  padding: 110px 7%;
+  background: #f5ebe6;
+}
+
+.gallery-grid {
+  columns: 3 260px;
+  column-gap: 24px;
+}
+
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 24px;
+  min-height: 260px;
+  border-radius: 34px;
+  padding: 30px;
+  display: flex;
+  align-items: end;
+  color: white;
+  font-size: 28px;
+  font-weight: 800;
+  background:
+    linear-gradient(rgba(20,14,14,0.05), rgba(20,14,14,0.65)),
+    url("images/hero-handmarta.png");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+}
+
+.gallery-item.tall {
+  min-height: 420px;
+}
+
+.gallery-item.wide {
+  min-height: 320px;
+}
+
+.como {
+  padding: 110px 7%;
+  background: #fffaf7;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.step {
+  padding: 38px;
+  border-radius: 32px;
+  background: white;
+  box-shadow: 0 22px 60px rgba(0,0,0,0.07);
+}
+
+.step span {
+  color: #d58b98;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.step h3 {
+  font-size: 24px;
+  margin: 20px 0 12px;
+}
+
+.step p {
+  color: #5c4d4d;
+  line-height: 1.8;
+}
+
+.contacto {
+  padding: 130px 7%;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(18,12,12,0.82), rgba(18,12,12,0.86)),
+    url("images/hero-handmarta.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.contact-content {
+  max-width: 820px;
+  margin: auto;
+}
+
+.contacto p {
+  font-size: 21px;
+  line-height: 1.8;
+  margin-bottom: 36px;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+  box-shadow: none;
+}
+
+.whatsapp {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  font-size: 28px;
+  display: grid;
+  place-items: center;
+  z-index: 999;
+  box-shadow: 0 16px 34px rgba(0,0,0,0.25);
+}
+
+footer {
+  padding: 28px;
+  text-align: center;
+  color: #e7dede;
+  background: #120d0d;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 1050px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .marta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .header {
+    height: 76px;
+    padding: 0 6%;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .hero {
+    padding: 130px 6% 70px;
+    background:
+      linear-gradient(rgba(255,250,247,0.9), rgba(255,250,247,0.92)),
+      url("images/hero-handmarta.png");
+    background-size: cover;
+    background-position: center right;
+  }
+
+  .hero h1,
+  .frase h2,
+  .section-title h2,
+  .marta h2,
+  .contacto h2 {
+    font-size: 43px;
+  }
+
+  .hero-text {
+    font-size: 17px;
+  }
+
+  .frase,
+  .productos,
+  .marta,
+  .galeria,
+  .como,
+  .contacto {
+    padding: 80px 6%;
+  }
+
+  .product-grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: fit-content;
+  }
+}
